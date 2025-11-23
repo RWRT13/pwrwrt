@@ -1,0 +1,256 @@
+﻿  pch.cpp
+  dllmain.cpp
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(85,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(88,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(90,9): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(90,14): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(90,24): error C2760: синтаксическая ошибка: непредвиденный элемент "+". Ожидается ","
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(90,27): error C2059: синтаксическая ошибка: ]
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(96,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(99,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(101,9): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(101,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(101,13): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(101,23): error C2760: синтаксическая ошибка: непредвиденный элемент "+". Ожидается ","
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(101,26): error C2059: синтаксическая ошибка: ]
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(110,1): warning C4312: приведение типов: преобразование из "int" в "unsigned char *" большего размера
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(111,1): warning C4312: приведение типов: преобразование из "unsigned int" в "int *" большего размера
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(111,1): warning C4311: приведение типов: усечение указателя из "void *" в "unsigned int"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(111,1): warning C4302: приведение типов: усечение из "void *" к "unsigned int"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(111,1): warning C4312: приведение типов: преобразование из "int" в "char *" большего размера
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(111,1): warning C4309: =: усечение константного значения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(149,5): warning C4312: приведение типов: преобразование из "int" в "unsigned char *" большего размера
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\macro_lib.h(151,5): warning C4312: приведение типов: преобразование из "int" в "unsigned char *" большего размера
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\struct_lib.h(43,14): warning C4311: приведение типов: усечение указателя из "void *" в "int"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\struct_lib.h(43,14): warning C4302: приведение типов: усечение из "void *" к "int"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(28,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(28,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(34,10): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(34,10): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(40,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(40,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(98,18): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(98,18): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(136,10): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(136,10): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(845,18): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(845,18): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1121,6): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1121,6): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1174,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1174,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1188,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1188,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1197,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1197,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1456,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1456,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1470,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1470,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1500,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1500,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1611,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1611,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1855,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(1855,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2125,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2125,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2154,17): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2154,17): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2169,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2169,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2233,19): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2233,19): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2565,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2565,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2584,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2584,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2649,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2649,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2797,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2797,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2806,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2806,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2912,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(2912,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3027,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3027,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3065,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3065,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3103,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3103,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3219,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3219,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3230,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3230,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3298,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3298,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3324,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3324,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3357,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3357,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3369,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3369,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3399,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3399,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3435,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3435,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3447,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3447,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3685,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3685,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3720,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(3720,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4241,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4241,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4248,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4248,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4276,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4276,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4317,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4317,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4370,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4370,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4389,19): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4389,19): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4495,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4495,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4502,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4502,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4578,6): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4578,6): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4590,8): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4590,8): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4604,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4604,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4644,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4644,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4721,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4721,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4728,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4728,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4734,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4734,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4746,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4746,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4757,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4757,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4801,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4801,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4833,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4833,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4852,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4852,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4884,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4884,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4891,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4891,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4934,5): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(4934,5): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(5182,9): warning C4200: нестандартное расширение: массив нулевого размера в структуре (объединении)
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\pw\protocol.h(5182,9): message : Этот член будет пропущен конструктором, установленным по умолчанию, или оператором назначения копии или перемещения
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,49): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,49): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,49): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,49): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,49): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,49): error C2065: jmp: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(4,70): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,50): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,50): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,50): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,50): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,50): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,50): error C2065: jmp: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(5,71): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C2760: синтаксическая ошибка: непредвиденный элемент "__asm". Ожидается "{"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(6,50): error C2146: синтаксическая ошибка: отсутствие "," перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C2760: синтаксическая ошибка: непредвиденный элемент "__asm". Ожидается "{"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(7,59): error C2146: синтаксическая ошибка: отсутствие "," перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,67): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,67): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,67): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,67): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,67): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,67): error C2065: jmp: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(8,88): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,68): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,68): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,68): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,68): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,68): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,68): error C2065: jmp: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(9,89): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,89): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,89): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,89): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,89): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,89): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,89): error C2065: jmp: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(10,110): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,70): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,70): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,70): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,70): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,70): error C2143: синтаксическая ошибка: отсутствие ";" перед "__asm"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,70): error C2065: jmp: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(11,91): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(13,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(16,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(18,9): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(18,17): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(18,17): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(19,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(19,9): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(19,17): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(19,17): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(20,9): error C2760: синтаксическая ошибка: непредвиденный элемент "идентификатор". Ожидается "{"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(20,17): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(20,27): error C2760: синтаксическая ошибка: непредвиденный элемент "+". Ожидается ","
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(20,29): error C3688: недопустимый литеральный суффикс "h"; не удалось найти литеральный оператор или шаблон литерального оператора "operator ""h"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(20,32): error C2059: синтаксическая ошибка: ]
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(26,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(29,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(31,9): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(31,17): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(31,17): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(32,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(32,9): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(32,17): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "ecx"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(32,17): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(33,9): error C2760: синтаксическая ошибка: непредвиденный элемент "идентификатор". Ожидается "{"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(33,17): error C2065: ecx: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(33,27): error C2760: синтаксическая ошибка: непредвиденный элемент "+". Ожидается ","
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(33,30): error C2059: синтаксическая ошибка: ]
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(40,12): error C2485: naked: неизвестный расширенный атрибут
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(43,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(45,5): error C2065: mov: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(45,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(45,13): error C2065: eax: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(46,5): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mul"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(46,5): error C2065: mul: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(46,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "edi"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(46,13): error C2065: edi: необъявленный идентификатор
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(47,5): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Файлы PW\PW155(c)DeadRaky\client_src\155dll\main\asm.hpp(47,13): fatal error C1003: число ошибок превышает 100; остановка компиляции
+  crypt.cpp
+  Выполнение Code Analysis для C/C++...
+  Создание кода...

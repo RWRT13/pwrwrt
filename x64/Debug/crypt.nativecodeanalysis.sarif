@@ -1,0 +1,59 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.32.31328.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/файлы pw/pw155(c)deadraky/client_src/155dll/main/crypt.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "548c7adc9b10dc7502f11c0b3062c6dd38642e6884f4dda91b0fe158dee5ac9c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/файлы pw/pw155(c)deadraky/client_src/155dll/pch.h"
+          },
+          "hashes": {
+            "sha-256": "02fa2c8926bb0255c1e716ec2fb4510cbc8b5762ba3f6d104f60ae049fc3f970"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/файлы pw/pw155(c)deadraky/client_src/155dll/framework.h"
+          },
+          "hashes": {
+            "sha-256": "4f0302ff1a4a85f099f0375625268cc6e76a190676ee7ac8cb179318b570def6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/файлы pw/pw155(c)deadraky/client_src/155dll/main/crypt.hpp"
+          },
+          "hashes": {
+            "sha-256": "241c0253ad68ff0e0f045a51afafcd1165503a4fae915fc6c966001f0eb2df41"
+          }
+        }
+      ]
+    }
+  ]
+}
